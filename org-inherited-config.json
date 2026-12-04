@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "fullsend: workflows are rendered by `fullsend repos install`; do not update",
+      "matchFileNames": [
+        ".github/workflows/fullsend.yaml",
+        ".github/workflows/prioritize.yml",
+        ".github/workflows/fullsend-fork-pr.yaml",
+        ".github/workflows/fullsend-poll-jira.yml"
+      ],
+      "enabled": false
+    }
+  ]
+}
